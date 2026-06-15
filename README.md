@@ -11,6 +11,7 @@ Technology Stack
 -Node.js
 
 About AlphaOcto
+
 AlphaOcto is a business management platform that includes:
 -LMS (Lead Management)
 -HRMS (Attendance, Leave, Assets, Payroll)
