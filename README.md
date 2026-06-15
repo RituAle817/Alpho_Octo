@@ -1,6 +1,7 @@
 AlphaOcto Automation Testing Project
 
 Overview
+
 This repository contains automated test scripts for the "AlphaOcto Management System"using "Playwright" with "JavaScript (JS)".
 The purpose of this project is to automate critical business workflows and validate system functionality through end-to-end testing.
 
